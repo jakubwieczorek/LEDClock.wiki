@@ -14,3 +14,11 @@ built, because of stabilization the power and magnets which can have influence f
 eat a lots of power.
 
 I've chosen contanct power supply.
+
+## Folders structures
+1. Code - the software part of the project with stmCubeMx file and sources packages.
+2. Documentation - extensive description of software in doxygen, and hardware part. Also pdf with a lots of images and thoughts.
+3. Datasheets - the datasheets of all parts.
+4. Schema - altium pcbs and schemas for clock and bldc driver.
+
+For more information go to documentation.
