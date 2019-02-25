@@ -29,6 +29,7 @@ To more details please clone the repository check it out on your own via Altium.
   <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/4.jpg" width="700" />
 </p>
 
-<p>Schematic is available under this link <a href="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/bldc_driver_schema.pdf">Download PDF</a>.</p>
+<p>Schematic is available under this link <a href="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/bldc_driver_schema.pdf">Download PDF</a>.
+</p>
 
 To more details please clone the repository check it out on your own via Altium. The subproject is in schema/bldc_driver folder in root directory of the project.
