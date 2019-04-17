@@ -8,6 +8,10 @@
 <a name="description" />
 
 ### 3.1 Description
+Hardware is built mainly from wooden cover with M3 screws. The construction is solid and well balanced by the nuts located on the bar. On the picture below is overall view for the device. 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/overall.jpg" width="700" />
+</p>
 
 <a name="power" />
 
