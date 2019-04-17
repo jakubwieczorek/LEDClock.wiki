@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/overall.JPG" width="900" />
+</p>
+
 ## Technology
 The main question is how to build that clock and basing on which technology do that. I've choosen stm32 microcontroller and hal library,
 because in my opinion there are the best at this time with huge power and capabilities and quite small price. To display fluent view there is need
