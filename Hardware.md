@@ -4,13 +4,14 @@
     - 3.2.1 [Battery](#battery)
     - 3.2.2 [Contact power supply](#contact)
     - 3.2.3 [Contactless power supply](#contactless)
-
+  - 3.3 [Bar](#bar)
+  - 3.4 [Driver](#driver)
 <a name="description" />
 
 ### 3.1 Description
-Hardware is built mainly from wooden cover with M3 screws. The construction is solid and well balanced by the nuts located on the bar. On the picture below is overall view for the device. 
+Hardware is built mainly from wooden cover with M3 screws. The construction is solid and well balanced by the nuts located on the bar. On the picture below is overall device view. 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/overall.jpg" width="700" />
+  <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/overall.JPG" width="900" />
 </p>
 
 <a name="power" />
@@ -40,4 +41,20 @@ Current solution is contactless power supply. Basing on the Farraday low changab
 On the picture below is presented the mounted contactless charger - the construction is a bit sophisticated.
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/charger_2.JPG" width="700" />
+</p>
+
+<a name="bar" />
+
+### 3.3 Bar
+Here are some photos of the bar with soldered elements. On the bottom left stm32 microcontroller. 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/pcbs.JPG" width="900" />
+</p>
+
+<a name="driver" />
+
+### 3.4 Driver
+Here is photograph of mounted and soldered pcb with bldc driver.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/driver.JPG" width="300"/>
 </p>
