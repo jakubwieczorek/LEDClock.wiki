@@ -56,5 +56,5 @@ Here are some photos of the bar with soldered elements. On the bottom left stm32
 ### 3.4 Driver
 Here is photograph of mounted and soldered pcb with bldc driver.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/driver.JPG" width="300"/>
+  <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/driver.JPG" width="900"/>
 </p>
