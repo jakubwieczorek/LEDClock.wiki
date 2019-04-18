@@ -1,10 +1,10 @@
-## 2 PCBs
-  - 2.1 [Bar PCB](#bar)
-  - 2.2 [BLDC controller PCB](#bldc)
+## 4 PCBs
+  - 4.1 [Bar PCB](#bar)
+  - 4.2 [BLDC controller PCB](#bldc)
 
 <a name="bar" />
 
-### 2.1 Bar PCB
+### 4.1 Bar PCB
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/3.jpg" width="700" />
@@ -23,7 +23,7 @@ In this schema are a few mistakes which I have to mention here.
 
 To more details please clone the repository check it out on your own via Altium. The subproject is in schema/spectral_clock folder in root directory of the project.
 
-### 2.2 BLDC controller PCB
+### 4.2 BLDC controller PCB
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/4.jpg" width="700" />
