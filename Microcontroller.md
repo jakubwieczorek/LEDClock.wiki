@@ -1,7 +1,23 @@
 # Microcontroller
-This chapter has a logic description for the **spectral clock** project. 
+This chapter has a documentation and logic description for the **spectral clock** project. 
 
+## 2 Files
+  - 2.1 [service.h](#service)
+    - 2.1.1 [structures](#service_structures)
+    - 2.1.2 [enumerations](#service_enums)
+    - 2.1.3 [functions](#service_functions)
+  - 2.2 [main.h](#main)
+    - 2.2.1 [functions](#main_functions)
+  - 2.2 [test.h](#test)
+    - 2.2.1 [functions](#test_functions)
+  - 2.2 [callbacks.h](#callback)
+    - 2.2.1 [functions](#callback_functions)
 
+<a name="service" />
+
+## service.h
+
+<a name="service_structures" />
 
 ## Structures
 
@@ -175,3 +191,83 @@ How much angles will be in whole circle
 
 The timer instance for example *htim4
 
+<a name="service_enums" />
+
+## Enumerations
+
+#### `enum  	UPPER_LEDS` { 
+  U9, U8, U7, U6, 
+  U5, U4, U3, U1 
+}
+leds for upper latch from up to down on schema 
+ 
+#### `enum  	LOWER_LEDS` { 
+  U32, U30, U28, U25, 
+  U24, U22, U20, U17 
+}
+leds for lower latch from up to down on schema 
+
+<a name="service_functions" />
+
+## Functions
+
+#### `void 	latch_data (led_latch_t a_latch)`
+latches states which are in leds array in led_latch_t instance
+ 
+#### `void 	update_leds (picture_t a_picture)`
+sets information from the picture data into leds in particular latches.
+ 
+#### `void 	update_resolution_time (engine_tim_t *a_engine, picture_tim_t *a_picture_tim)`
+updates resolution time
+ 
+#### `void 	change_picture (uint8_t a_picture_idx, picture_t *a_picture)`
+change picture 'A' -> HALF_WHEEL 'B' -> CLOCK 'C' -> ONYKS
+
+<a name="main" />
+
+## main.h
+
+<a name="main_functions" />
+
+### Functions
+
+#### `void init_leds (void)`
+
+init leds instances 
+
+#### `void init_upper_leds (void)`
+
+init leds instances in upper latch 
+
+#### `void init_lower_leds (void)`
+
+init leds instances in lower latch 
+
+<a name="test" />
+
+## test.h
+
+<a name="test_functions" />
+
+### Functions
+
+#### `void test_power_suply (void)`
+enable to switch on 3 leds after switching on power supply 
+ 
+#### `void test_leds_and_latch (void)`
+test view leds 
+
+<a name="callback" />
+
+## callback.h
+Implementation of the collbacks
+
+<a name="callback_functions" />
+
+### Functions
+
+#### `void 	HAL_TIM_PeriodElapsedCallback (TIM_HandleTypeDef *htim)`
+ 
+#### `void 	HAL_GPIO_EXTI_Callback (uint16_t GPIO_Pin)`
+ 
+#### `void 	HAL_UART_RxCpltCallback (UART_HandleTypeDef *huart)`
