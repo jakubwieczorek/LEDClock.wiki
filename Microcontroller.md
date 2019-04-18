@@ -19,7 +19,7 @@ This chapter has a documentation for the stm32 program written in HAL library an
 
 <a name="service_structures" />
 
-## Structures
+### Structures
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
@@ -32,7 +32,7 @@ This chapter has a documentation for the stm32 program written in HAL library an
 
 <a name="struct_e_n_g_i_n_e___t_i_m" />
 
-## struct `ENGINE_TIM` 
+### struct `ENGINE_TIM` 
 
 struct represanting timer for counting the time of whole ratio
 
@@ -55,7 +55,7 @@ The timer instance for example *htim4
 
 <a name="struct_e_v_e_n_t_s" />
 
-## struct `EVENTS` 
+### struct `EVENTS` 
 
 events updated by particular callbacks. Directs the program execution.
 
@@ -85,7 +85,7 @@ event occured from uart so change picture depending on user command by bluetooth
 
 <a name="struct_l_e_d" />
 
-## struct `LED`
+### struct `LED`
 
 struct represanting particular [LED](#struct_l_e_d) instance with port and pin
 
@@ -108,7 +108,7 @@ For example GPIO_PIN_10
 
 <a name="struct_l_e_d___l_a_t_c_h" />
 
-## struct `LED_LATCH`
+### struct `LED_LATCH`
 
 struct represanting one of latches with port and pin also the array with leds instances
 
@@ -138,7 +138,7 @@ The array of leds instances **See also**: [LED](#struct_l_e_d)
 
 <a name="struct_p_i_c_t_u_r_e" />
 
-## struct `PICTURE`
+### struct `PICTURE`
 
 the picture displayed by leds
 
@@ -161,7 +161,7 @@ the part of resolution for example if resolution 360 then from 0 to 359. It is t
 
 <a name="struct_p_i_c_t_u_r_e___t_i_m" />
 
-## struct `PICTURE_TIM`
+### struct `PICTURE_TIM`
 
 struct represanting timer for counting the time of leds switching on in smallest angle
 
