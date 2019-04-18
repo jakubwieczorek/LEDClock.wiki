@@ -1,5 +1,5 @@
 # Microcontroller
-This chapter has a documentation for the stm32 program written in HAL library and logic description for the **spectral clock** project. 
+This chapter has a documentation for the stm32 program written in HAL library and logic description for the **spectral clock** project. The idea for the application working is to checking in the main loop the states which are set in callbacks functions. This provides that processor time is more or less exactly the same in every interruption. There are 3 main states. First of all state for zero crossing detection. Phototransistor is a benchmark and when he notify an interruption the timer start counting till second interruption occur. This time is the time of one ratio. Then that time is divided by 360 degrees and in each degree in two dimentional array is defined order of switching on or off leds. For every degree in addition the interrupt is reported and the function for setting leds is called. Finally the event for picture change notified by uart (user action).
 
 ## 2 Microcontroller documentation
   - 2.1 [service.h](#service)
