@@ -1,7 +1,7 @@
 # Microcontroller
-This chapter has a documentation and logic description for the **spectral clock** project. 
+This chapter has a documentation for the stm32 program written in HAL library and logic description for the **spectral clock** project. 
 
-## 2 Files
+## 2 Microcontroller documentation
   - 2.1 [service.h](#service)
     - 2.1.1 [structures](#service_structures)
     - 2.1.2 [enumerations](#service_enums)
