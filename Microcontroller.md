@@ -8,10 +8,10 @@ This chapter has a documentation for the stm32 program written in HAL library an
     - 2.1.3 [functions](#service_functions)
   - 2.2 [main.h](#main)
     - 2.2.1 [functions](#main_functions)
-  - 2.2 [test.h](#test)
-    - 2.2.1 [functions](#test_functions)
-  - 2.2 [callbacks.h](#callback)
-    - 2.2.1 [functions](#callback_functions)
+  - 2.3 [test.h](#test)
+    - 2.3.1 [functions](#test_functions)
+  - 2.4 [callbacks.h](#callback)
+    - 2.4.1 [functions](#callback_functions)
 
 <a name="service" />
 
