@@ -34,7 +34,7 @@ To more details please clone the repository check it out on your own via Altium.
 #### 4.1.2 Second release
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/second_release.jpg" width="700" />
+  <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/second_release_pcb_bar.png" width="700" />
 </p>
 
 <p>Schematic is available under this link <a href="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/schema_release_2.pdf">Download PDF</a>.
