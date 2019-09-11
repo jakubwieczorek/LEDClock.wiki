@@ -37,6 +37,8 @@ To more details please clone the repository check it out on your own via Altium.
   <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/second_release_pcb_bar.png" width="700" />
 </p>
 
+Bugs mentioned in first release like C47 pin not shorted to Q1 or HC05 powered by 3.3V instead of 5V are fixed now. Additionally PCB size itself has been reduced 3 times.
+
 <p>Schematic is available under this link <a href="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/schema_release_2.pdf">Download PDF</a>.
 </p>
 
