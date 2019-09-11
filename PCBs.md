@@ -1,10 +1,16 @@
 ## 4 PCBs
   - 4.1 [Bar PCB](#bar)
+    - 4.1.1 [First release](#first_release)
+    - 4.1.2 [Second release](#second_release)
   - 4.2 [BLDC controller PCB](#bldc)
 
 <a name="bar" />
 
 ### 4.1 Bar PCB
+
+<a name="first_release" />
+
+#### 4.1.1 First release
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/3.jpg" width="700" />
@@ -22,6 +28,17 @@ In this schema are a few mistakes which I have to mention here.
 4. C47 pin 2 should be shorted to Q1 pin 2, so the catode of the phototransistor - the mistake is in PCB not in schema. 
 
 To more details please clone the repository check it out on your own via Altium. The subproject is in schema/spectral_clock folder in root directory of the project.
+
+<a name="second_release" />
+
+#### 4.1.2 Second release
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/second_release.jpg" width="700" />
+</p>
+
+<p>Schematic is available under this link <a href="https://raw.githubusercontent.com/wiki/jakubwieczorek/spectral_clock/schema_release_2.pdf">Download PDF</a>.
+</p>
 
 ### 4.2 BLDC controller PCB
 
